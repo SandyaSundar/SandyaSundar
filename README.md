@@ -1,8 +1,6 @@
 
 ---
 
-## `01 / ABOUT ME`
-
 I'm a Computer Science student interested in **software engineering, backend systems, artificial intelligence, and intelligent automation**.
 
 I enjoy understanding how things work, experimenting with emerging technologies, and turning ideas into functional solutions.
@@ -16,27 +14,25 @@ My approach: **Think deeply. Build practically. Create with purpose.**
 
 ---
 
-## `02 / TECH STACK`
+### Toolkit
 
-**Languages & Development**
+**Frontend & Design**  
+`React.js` · `Tailwind CSS` · `Vite` · `Figma` · `HTML/CSS`
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,js,ts,html,css" />
-</p>
+**Backend, AI & Systems**  
+`Python` · `FastAPI` · `PostGIS` · `SQLite` · `ONNX Runtime` · `Linux`
 
-**Frameworks & Tools**
+**Workflow & Deployment**  
+`Git` · `GitHub` · `Vercel` · `Firebase`
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,tanstack,git,github,vscode" />
-</p>
-
+---
 **Areas of Interest**
 
 `AI & Intelligent Systems` · `Backend Engineering` · `Multi-Agent Systems` · `Automation` · `System Design`
 
 ---
 
-## `03 / FEATURED PROJECTS`
+## FEATURED PROJECTS
 
 <table>
 <tr>
@@ -84,7 +80,7 @@ An ongoing project to build an intelligent personal assistant that makes everyda
 
 ---
 
-## `04 / CURRENTLY EXPLORING`
+## CURRENTLY EXPLORING
 
 - Scalable backend architectures.
 - AI agents and agentic workflows.
@@ -94,24 +90,8 @@ An ongoing project to build an intelligent personal assistant that makes everyda
 
 ---
 
-## `05 / GITHUB ANALYTICS`
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SandyaSundar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SandyaSundar&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=SandyaSundar&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-
-## `06 / CONNECT`
+## CONNECT
 
 <div align="center">
 
