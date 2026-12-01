@@ -1,13 +1,4 @@
-<!--
-  Profile README for SandyaSundar
-  Theme-aware hero assets: dark.svg and light.svg
--->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="Sandya Sundar — Full-Stack Development, AI and Automation" width="100%">
-</picture>
 
 <h2 align="center">Hello, I'm Sandya 👋</h2>
 
